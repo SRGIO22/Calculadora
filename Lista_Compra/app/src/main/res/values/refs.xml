@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="ic_manzana" />
+    <drawable name="ic_platano" />
+    <drawable name="ic_pan" />
+    <drawable name="ic_leche" />
+    <drawable name="ic_huevos" />
+    <drawable name="ic_queso" />
+    <drawable name="ic_agua" />
+</resources>

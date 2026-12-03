@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de la compra</string>
+    <string name="titulo">Mi lista de la compra</string>
+    <string name="seleccionar_producto">Elige un producto:</string>
+    <string name="hint_nombre">Nombre del artículo</string>
+    <string name="hint_cantidad">Cantidad</string>
+    <string name="boton_agregar">Añadir artículo</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cantidad_formato">Cantidad: %1$d</string>
+    <string name="lista_vacia">La lista está vacía. ¡Añade tu primer artículo!</string>
+    <string name="ayuda_menu">Mantén pulsado un artículo para ver más opciones</string>
+    <string name="error_nombre">Escribe el nombre del artículo</string>
+    <string name="error_cantidad">Escribe una cantidad mayor que 0</string>
+    <string name="articulo_anadido">%1$s añadido a la lista</string>
+    <string name="articulo_eliminado">%1$s eliminado de la lista</string>
+    <string name="unidad_anadida">Una unidad más de %1$s</string>
+    <string name="menu_anadir">Añadir (+1 unidad)</string>
+    <string name="menu_eliminar">Eliminar</string>
+    <string name="desc_imagen">Imagen del artículo</string>
+
+    <string-array name="productos">
+        <item>Otro</item>
+        <item>Manzanas</item>
+        <item>Plátanos</item>
+        <item>Pan</item>
+        <item>Leche</item>
+        <item>Huevos</item>
+        <item>Queso</item>
+        <item>Agua</item>
+    </string-array>
+</resources>
